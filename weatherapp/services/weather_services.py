@@ -15,4 +15,5 @@ async def get_weather(city):
         feels_like=data["main"]["feels_like"],
         humidity=data["main"]["humidity"],
         pressure=data["main"]["pressure"],
+        weather=data["weather"],
     )
